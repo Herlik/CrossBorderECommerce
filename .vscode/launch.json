@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: 主程序",
+            "type": "python",
+            "request": "launch",
+            "program": "main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: 打包程序",
+            "type": "python",
+            "request": "launch",
+            "program": "build_exe.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

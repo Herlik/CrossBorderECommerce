@@ -1,0 +1,25 @@
+# 依赖目录
+node_modules/
+
+# 构建输出目录
+dist/
+build/
+.next/
+out/
+
+# 环境变量文件
+.env
+.env.local
+
+# 日志文件
+*.log
+
+# 编辑器/IDE 目录和文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
